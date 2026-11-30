@@ -16,7 +16,7 @@ Feature engineering and logistic regression to tell spam from ham (non-spam) ema
 
 ## Overview
 
-A binary email classifier built as Project 2 for UC Berkeley's Data 100 (Principles and Techniques of Data Science), Spring 2022. **Part A** builds a bag-of-words feature function, fits a baseline logistic regression, and evaluates it with accuracy, precision, recall, and false-alarm rate. **Part B** is open-ended: I engineered my own features from email bodies and subjects. The final model reached **91.5% validation accuracy**, up from 75.8% training accuracy for the 5-word baseline. The data is 8,348 labeled emails from the SpamAssassin public corpus.
+A binary email classifier built as Project 2 for UC Berkeley's Data 100 (Principles and Techniques of Data Science). **Part A** builds a bag-of-words feature function, fits a baseline logistic regression, and evaluates it with accuracy, precision, recall, and false-alarm rate. **Part B** is open-ended: I engineered my own features from email bodies and subjects. The final model reached **91.5% validation accuracy**, up from 75.8% training accuracy for the 5-word baseline. The data is 8,348 labeled emails from the SpamAssassin public corpus.
 
 ## Highlights
 
@@ -78,4 +78,4 @@ Python, Jupyter, pandas, NumPy, scikit-learn, Matplotlib, seaborn
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 100: Principles and Techniques of Data Science** (Spring 2022). The project skeleton, questions, dataset (from the SpamAssassin public corpus), and autograder tests were provided by the course staff. I wrote the solution code, the custom feature set, and the written answers. The classmates I discussed the project with are credited at the top of each notebook.
+Built for **UC Berkeley Data 100: Principles and Techniques of Data Science**. The project skeleton, questions, dataset (from the SpamAssassin public corpus), and autograder tests were provided by the course staff. I wrote the solution code, the custom feature set, and the written answers. The classmates I discussed the project with are credited at the top of each notebook.
